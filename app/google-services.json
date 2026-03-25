@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "765444771291",
+    "firebase_url": "https://database-41817-default-rtdb.firebaseio.com",
+    "project_id": "database-41817",
+    "storage_bucket": "database-41817.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765444771291:android:158a38e2aca81ae9d96bfe",
+        "android_client_info": {
+          "package_name": "com.example.database"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyMlIXufOtcRa05KIikLJ0xBs_2N-bDZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
